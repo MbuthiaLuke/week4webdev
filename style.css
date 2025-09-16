@@ -1,0 +1,44 @@
+@media screen and (width >= 193px) { /* set container break for min device width */
+    .container{
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: row;
+        gap: 10px;
+        background: purple;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        border: solid black;
+        min-height: fit-content; /* adopt container width to box height */
+        min-width: min-content; /* adopt container width to box width */
+    }
+}
+
+@media screen and (width >= 193px) { /* set box break for min device width */
+    .box{
+        flex: 1 1 200px;
+        background: burlywood;
+        color: white;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        padding: 20px;
+        text-align: center;
+        margin: 20px;
+    }
+}
+
+.container1{
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-gap: 10px;
+    margin-top:30px ;
+}
+
+.grid{
+    background: olivedrab;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 10px;
+    justify-content: center;
+    text-align: center;
+    align-content: center;
+}
